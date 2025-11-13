@@ -24,10 +24,10 @@ ficha_final = {
     "Nome": nome_heroi,
     "Raça": raca_heroi,
     "Classe": classe_heroi,
-    "Força": random.choice(3, 20),
-    "Inteligencia": random.choice(3, 20),
-    "Destreza": random.choice(3, 20),
-    "Carisma": random.choice(3, 20),
+    "Força": random.randint(3, 20),
+    "Inteligencia": random.randint(3, 20),
+    "Destreza": random.randint(3, 20),
+    "Carisma": random.randint(3, 20),
     "Inventario": mochila_heroi
 }
 
